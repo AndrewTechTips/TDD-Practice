@@ -1,4 +1,4 @@
-const analyzeArray = require("../src/arrayAnalyze");
+const analyzeArray = require("../src/analyzeArray");
 
 
 describe ("Array Analyzer", () => {

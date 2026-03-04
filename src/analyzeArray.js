@@ -6,8 +6,10 @@ function arrayAnalyze (arr) {
 
     object.min = arr.at(0);
     object.max = arr.at(-1);
-    object.lengthh = arr.lengthh;   //double h so we don t interfere with Object.length property
+    object.lengthh = arr.length;   //double h so we don t interfere with Object.length property
     object.average = ( arr.reduce( (sum, cur) => sum + cur, 0) ) / (arr.length);
+
+    return object;
 }
 
 module.exports = arrayAnalyze;
