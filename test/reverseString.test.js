@@ -7,6 +7,6 @@ describe("Reverse String", () => {
     });
 
     test("Multiple Strings", () => {
-        expect(reverseString("The boy")).toBe("yob eht");
+        expect(reverseString("The boy")).toBe("yob ehT");
     });
 })
