@@ -25,8 +25,17 @@ const Calculator = ( () => {
         validateNumbers(a, b);
         if(b === 0) 
             return "Cannot Divide by 0!"
-        
+
         return a / b;
     }
 
+    return {
+        add, 
+        sub,
+        mul,
+        div
+    };
+
 })();
+
+module.exports = Calculator
